@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1130" viewBox="0 0 1080 1130" role="img" aria-labelledby="title desc">
+  <title id="title">How Orion moves a requirement forward</title>
+  <desc id="desc">A flowchart of Orion's thirteen stages in two columns. The left column holds init, screenshot_context, initial_diagnosis, initial_idea, the self_audit panel with its four attacks, and the final v2. The right column holds plan, implement, clean_room_review, verify, pending_review, wait_confirm_ship (the only human gate), ship, and done.</desc>
+  <defs>
+    <style>
+      .canvas { fill: #f7faf8; }
+      .title { font: 700 42px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #17231d; }
+      .subtitle { font: 400 22px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #56635d; }
+      .stage { fill: #ffffff; stroke: #77837d; stroke-width: 2; }
+      .gate { fill: #f2fbf6; stroke: #197a4b; stroke-width: 3; }
+      .gate-inner { fill: none; stroke: #197a4b; stroke-width: 1.5; }
+      .audit { fill: #eef3fb; stroke: #3b63a8; stroke-width: 2.5; }
+      .stage-title { font: 700 25px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1c2923; text-anchor: middle; }
+      .stage-copy { font: 400 17px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #647069; text-anchor: middle; }
+      .gate-title { font: 700 25px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #125f3a; text-anchor: middle; }
+      .gate-copy { font: 500 17px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #357257; text-anchor: middle; }
+      .audit-title { font: 700 25px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f3f78; }
+      .audit-sub { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #42598a; }
+      .audit-copy { font: 400 17px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #4b5f8c; }
+      .connector { fill: none; stroke: #78847e; stroke-width: 2.5; marker-end: url(#arrow); }
+      .connector-label { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #58645e; }
+      .note { fill: #eef3f0; }
+      .note-title { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #26332d; }
+      .note-copy { font: 400 17px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #5a6760; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#78847e"></path>
+    </marker>
+  </defs>
+
+  <rect class="canvas" width="1080" height="1130"></rect>
+
+  <text class="title" x="60" y="70">How Orion moves a requirement forward</text>
+  <text class="subtitle" x="60" y="108">Thirteen stages, one human gate. Stages 1 to 11 run without a break.</text>
+
+  <rect class="stage" x="60" y="190" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="280" y="221">1. init</text>
+  <text class="stage-copy" x="280" y="248">Read the task, repository rules, and lessons ledger</text>
+  <path class="connector" d="M280 260 V286"></path>
+
+  <rect class="stage" x="60" y="290" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="280" y="321">2. screenshot_context</text>
+  <text class="stage-copy" x="280" y="348">Screenshots and recordings are first-class evidence</text>
+  <path class="connector" d="M280 360 V386"></path>
+
+  <rect class="stage" x="60" y="390" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="280" y="421">3. initial_diagnosis</text>
+  <text class="stage-copy" x="280" y="448">Falsifiable candidate root causes, no code changes</text>
+  <path class="connector" d="M280 460 V486"></path>
+
+  <rect class="stage" x="60" y="490" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="280" y="521">4. initial_idea</text>
+  <text class="stage-copy" x="280" y="548">Draft a first plan and grade each change</text>
+  <path class="connector" d="M280 560 V596"></path>
+
+  <rect class="audit" x="60" y="600" width="440" height="250" rx="15"></rect>
+  <text class="audit-title" x="84" y="636">5. self_audit</text>
+  <text class="audit-sub" x="84" y="668">Four attacks on the v1 diagnosis and plan</text>
+  <text class="audit-copy" x="84" y="706">1. Commit archaeology: 15+ core files, last 30 days</text>
+  <text class="audit-copy" x="84" y="738">2. Breadth ledger: 50+ related files, kept by script</text>
+  <text class="audit-copy" x="84" y="770">3. Forced falsification: three charges</text>
+  <text class="audit-copy" x="84" y="802">4. Scripted gate: coverage.mjs --verify exits 0</text>
+  <path class="connector" d="M280 850 V886"></path>
+
+  <rect class="stage" x="60" y="890" width="440" height="72" rx="15"></rect>
+  <text class="stage-title" x="280" y="920">What survives becomes v2</text>
+  <text class="stage-copy" x="280" y="947">Correction table, then a non-blocking broadcast</text>
+
+  <path class="connector" d="M500 926 H540 V150 H800 V186"></path>
+  <text class="connector-label" x="672" y="141">The final v2 plan</text>
+
+  <rect class="stage" x="580" y="190" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="800" y="221">6. plan</text>
+  <text class="stage-copy" x="800" y="248">Implementation plan built from v2</text>
+  <path class="connector" d="M800 260 V286"></path>
+
+  <rect class="stage" x="580" y="290" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="800" y="321">7. implement</text>
+  <text class="stage-copy" x="800" y="348">Change code, add tests, follow existing patterns</text>
+  <path class="connector" d="M800 360 V386"></path>
+
+  <rect class="stage" x="580" y="390" width="440" height="84" rx="15"></rect>
+  <text class="stage-title" x="800" y="417">8. clean_room_review</text>
+  <text class="stage-copy" x="800" y="440">Blocking issue: patch and review again</text>
+  <text class="stage-copy" x="800" y="462">At most 6 rounds, then stop for a person</text>
+  <path class="connector" d="M800 474 V496"></path>
+
+  <rect class="stage" x="580" y="500" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="800" y="531">9. verify</text>
+  <text class="stage-copy" x="800" y="558">Run the declared tests and verify for real</text>
+  <path class="connector" d="M800 570 V586"></path>
+
+  <rect class="stage" x="580" y="590" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="800" y="621">10. pending_review</text>
+  <text class="stage-copy" x="800" y="648">Assemble the testing package</text>
+  <path class="connector" d="M800 660 V676"></path>
+
+  <rect class="gate" x="580" y="680" width="440" height="88" rx="15"></rect>
+  <rect class="gate-inner" x="586" y="686" width="428" height="76" rx="11"></rect>
+  <text class="gate-title" x="800" y="715">11. wait_confirm_ship</text>
+  <text class="gate-copy" x="800" y="744">The only gate: the assignee's [SUBMIT FOR QA]</text>
+  <path class="connector" d="M800 768 V784"></path>
+
+  <rect class="stage" x="580" y="788" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="800" y="819">12. ship</text>
+  <text class="stage-copy" x="800" y="846">Rebase, merge, push, verify, update the task</text>
+  <path class="connector" d="M800 858 V874"></path>
+
+  <rect class="stage" x="580" y="878" width="440" height="70" rx="15"></rect>
+  <text class="stage-title" x="800" y="909">13. done</text>
+  <text class="stage-copy" x="800" y="936">Write new lessons back to the lessons ledger</text>
+
+  <rect class="note" x="60" y="990" width="960" height="100" rx="18"></rect>
+  <text class="note-title" x="88" y="1026">Stages 1 to 11 never stop to wait</text>
+  <text class="note-copy" x="88" y="1058">A failed run resumes from state.json and the stage artifacts. Only stage 11 waits, and only for the task assignee.</text>
+</svg>
