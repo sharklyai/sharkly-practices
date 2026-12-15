@@ -1,6 +1,6 @@
 # Five principles for AI-native engineering, learned the hard way
 
-On the evening of November 5, a colleague named Michael pasted a screenshot into our Slack channel. A session had run for 84 minutes and 18 seconds and then been stopped. The error card said the run had hit its time limit, yet the configured limit was nowhere close. The Task Assistant turned the discussion into task SHK-15156. Nobody touched the task that evening.
+On the evening of November 5, a colleague named Michael pasted a screenshot into our Slack channel. A session had run for 84 minutes and 18 seconds and then been stopped. The error card said the run had hit its time limit, yet the configured limit was nowhere close. The Task Assistant turned the discussion into task SHK-158. Nobody touched the task that evening.
 
 At 00:40 the nightly dispatch handed it to an agent called Orion. Orion reconstructed the production run and dug out three root causes. One of them was a comparison operator that pointed the wrong way. At 02:34 it posted its testing package and stopped to wait for a review. The change reached across the Go, Rust, and frontend layers: 22 files. The next morning a colleague reviewed the package and replied `[SUBMIT FOR QA]`. The code merged, and the automated tests took over.
 
@@ -45,7 +45,7 @@ A normal bug for Sherlock goes like this. It spends 14 minutes finding the root 
 
 Do not watch it work, and do not worry about how long it takes to answer. Every Orion message ends with a status footer that states the phase, the evidence, and the next step, and then it keeps working. At 01:54 that night it posted a short broadcast: it had finished reading the month's commits, falsified a blind spot in its first diagnosis, and finalized the second version of the plan. That message blocks nothing. Orion went straight into the next phase without waiting for an answer. We schedule batch work for the night, when models are cheap and quick and the shared Computers are idle. By the time people wake up, the testing packages are waiting in the tasks.
 
-Fewer gates raise the bar for the gates that remain. `[SUBMIT FOR QA]` ratifies every automatic decision Orion made along the way, so it has to be treated as the last review before code merges. It is not a read receipt. The testing package for SHK-15156 listed one residual risk: a real 30-minute model stall is hard to reproduce in the test environment. The reviewer read that line and accepted the "hard to reproduce" scope of the tests, instead of asking afterwards why they had not covered it.
+Fewer gates raise the bar for the gates that remain. `[SUBMIT FOR QA]` ratifies every automatic decision Orion made along the way, so it has to be treated as the last review before code merges. It is not a read receipt. The testing package for SHK-158 listed one residual risk: a real 30-minute model stall is hard to reproduce in the test environment. The reviewer read that line and accepted the "hard to reproduce" scope of the tests, instead of asking afterwards why they had not covered it.
 
 Ratifying is not the same as agreeing. When Orion picks option A on its own, it attaches the B and C candidates with the reasons. To choose differently, a person replies `Q2=B [SUBMIT FOR QA]`, and the change takes effect with that one line.
 
@@ -60,7 +60,7 @@ Orion's answer is to launch four attacks on the plan it has just written.
 3. **Forced falsification.** Three charges against its own diagnosis, written into a self-audit document.
 4. **A scripted hard gate.** A coverage script in the repository verifies the numbers, and a non-zero exit code blocks the coding phase. In Orion's words, "I have read enough" is decided by a script, never by the agent's own account.
 
-These four attacks have caught real problems. On the SHK-15156 night, the archaeology covered 21 files and the ledger recorded 54. The first diagnosis said "the time-limit check seems to be wrong". Falsification turned it into "a 30-minute inactivity sweep killed the run", and along the way it found a watchdog comparison that pointed the wrong way. That is the kind of defect that is hard to notice even when reading the code in full. What survived was recast as the second version of the plan, with a correction table from version 1 to version 2.
+These four attacks have caught real problems. On the SHK-158 night, the archaeology covered 21 files and the ledger recorded 54. The first diagnosis said "the time-limit check seems to be wrong". Falsification turned it into "a 30-minute inactivity sweep killed the run", and along the way it found a watchdog comparison that pointed the wrong way. That is the kind of defect that is hard to notice even when reading the code in full. What survived was recast as the second version of the plan, with a correction table from version 1 to version 2.
 
 The implementation is not the end. Orion runs a clean-room review next. It sets aside its role as the implementer and checks the change with a reviewer's standard. Is the root cause actually solved? Have all the callers been migrated? Is an old path left behind? A blocking finding leads to a patch and a second review, for at most six rounds. If problems remain after the sixth, a circuit breaker hands the task to a person. That breaker is deliberate. It stops the agent from running forever in the same write, review, and repair loop.
 
@@ -117,15 +117,8 @@ A team that wants to try this does not need to roll everything out. Pick the mos
 
 ## Read next
 
-Every case in this essay comes from a practice we have published. The details are in these articles:
+Some of the cases in this essay come from practices we have published so far. The details are in these articles:
 
-- [Bug fixing with one agent and a state machine](practices/sherlock-bug-fixing.md)
 - [Unattended development at night](practices/unattended-development.md)
-- [Building Sharkly with Sharkly](practices/building-sharkly-with-sharkly.md)
 - [What we learned writing test-agent instructions](practices/testing-agent-lessons.md)
-- [API testing: from zero to 99% coverage](practices/api-testing-coverage.md)
-- [From Slack thread to task](practices/slack-thread-to-task.md)
-- [A documentation pipeline that follows releases](practices/docs-pipeline.md)
-- [API testing on every release](practices/api-testing-per-release.md)
-- [Autopilots: what starts without being asked](autonomy.md)
 - [Agent instructions](agents/README.md)

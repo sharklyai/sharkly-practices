@@ -6,8 +6,8 @@ To view a copy of the license, visit https://creativecommons.org/licenses/by/4.0
 
 ## What this license covers
 
-- The articles under `practices/`, and the pages `principles.md` and `autonomy.md`.
-- The pages that support them: `SCREENSHOTS.md` and `READING.md`.
+- The articles under `practices/`, and the page `principles.md`.
+- The page that supports them: `READING.md`.
 - Every file under `assets/`.
 
 ## What it does not cover

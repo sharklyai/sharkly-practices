@@ -16,7 +16,7 @@ Claude Platform documentation. [Read it](https://platform.claude.com/docs/en/man
 
 The page describes two ways for an agent to hand work to other agents. With subagents, the agent delegates and reads back what each one reports. With dynamic workflows, the agent writes a program that runs many agents in the background and combines their results.
 
-Our [QA Crew lead](agents/fiona.md) works differently again. It hands work over by mentioning a member in the conversation of the task, ends its turn, and picks the task up again when the member has posted its result as a comment. The task is the only place the state lives. [Autopilots: what starts without being asked](autonomy.md#the-status-is-the-handoff) goes into why.
+Our [QA Crew lead](agents/fiona.md) works differently again. It hands work over by mentioning a member in the conversation of the task, ends its turn, and picks the task up again when the member has posted its result as a comment. The task is the only place the state lives.
 
 ## Plan mode is dead
 

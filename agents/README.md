@@ -28,14 +28,12 @@ The prompts are a snapshot. They change whenever an agent teaches us a new rule,
 
 April stands outside the Crew, and Reed sits beside the relay rather than on it. [The Crew page](qa-crew.md) explains the division of work.
 
-The agents of other pipelines, such as the planning and writing agents of the [documentation pipeline](../practices/docs-pipeline.md), are not published yet either.
-
 ## Skills
 
 A prompt sometimes loads a Skill: a separate set of instructions for one job, such as diagnosing a bug or assembling a testing package. The Skills themselves are not published yet. The page of an agent lists the ones its prompt loads.
 
 ## Before you use one
 
-- **Start with what the team needs first.** [What the team needs in place first](../practices/building-sharkly-with-sharkly.md#what-the-team-needs-in-place-first) lists it: one repository for the frontend and the backend, tests that can be repeated, and acceptance criteria for every feature.
+- **Start with what the team needs first.** One repository for the frontend and the backend, tests that can be repeated, and acceptance criteria for every feature.
 - **Change what is ours.** The names of the agents, the statuses, the branches, the accounts, and the IDs belong to our Space. Values in angle brackets are placeholders.
 - **Keep the parts that keep an agent honest.** An agent never sends `[SUBMIT FOR QA]`. A testing agent changes no status, with one exception written into Whitney's instructions. A result counts only when it is a comment on the task.
