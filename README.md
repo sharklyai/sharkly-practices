@@ -14,6 +14,7 @@ Sharkly is a collaboration platform for AI-coding teams, for many people and man
 
 | Step | Article | What it follows |
 | --- | --- | --- |
+| Development | [How to build an AI agent that fixes bugs reliably](practices/sherlock-bug-fixing.md) | One bug fix by Sherlock, and the state machine behind it |
 | Development at night | [Unattended development at night](practices/unattended-development.md) | One task that Orion takes from a screenshot to a testing package in 113 minutes |
 | Testing | [What we learned writing test-agent instructions](practices/testing-agent-lessons.md) | The pitfalls that decide whether a test conclusion is right |
 

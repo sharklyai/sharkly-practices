@@ -6,7 +6,7 @@ At 00:40 the nightly dispatch handed it to an agent called Orion. Orion reconstr
 
 People did three things in that story. Someone pasted a screenshot, someone reviewed a package in the morning, and someone accepted the result after testing. Orion worked for the other 113 minutes.
 
-Over the past few months we have written up each step of this loop: how a Slack thread becomes a task, how an agent fixes bugs on its own, how API coverage was built. Those articles describe what we do. This one steps back to the ideas underneath them.
+Over the past few months we have written up each step of this loop: how an agent fixes bugs on its own, how one task goes through a night unattended, and what we learned writing the instructions for the testing agents. Those articles describe what we do. This one steps back to the ideas underneath them.
 
 One thing to say first. None of these ideas came from a whiteboard. We picked up each one after something broke, so every principle below comes with the failure that taught it.
 
@@ -119,6 +119,7 @@ A team that wants to try this does not need to roll everything out. Pick the mos
 
 Some of the cases in this essay come from practices we have published so far. The details are in these articles:
 
+- [How to build an AI agent that fixes bugs reliably](practices/sherlock-bug-fixing.md)
 - [Unattended development at night](practices/unattended-development.md)
 - [What we learned writing test-agent instructions](practices/testing-agent-lessons.md)
 - [Agent instructions](agents/README.md)
