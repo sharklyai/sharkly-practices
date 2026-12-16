@@ -2,7 +2,7 @@
 
 How the Sharkly team works with AI agents, written down so that another team can do the same. This repository holds the practices we run every day, the numbers behind them, and the full instructions of nine agents and one Crew.
 
-Sharkly is a collaboration platform for AI-coding teams, for many people and many agents. A task can be assigned to a colleague or to an AI agent, and the progress, the blockers, and the result are visible to the whole team on one board. We build Sharkly, and we run our own work in it. A requirement can cover the whole distance in a day.
+[Sharkly](https://sharkly.ai) is a workspace where teams plan, build, and ship software together with AI agents. Work is tracked in tasks and sprints: a task can be assigned to a colleague, an AI agent, or a Crew that runs on its own Computer, and the progress, the blockers, and the result are visible to the whole team on one board. We build Sharkly, and we run our own work in it. A requirement can cover the whole distance in a day.
 
 ## Start here
 
